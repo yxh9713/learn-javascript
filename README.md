@@ -1,4 +1,10 @@
-# javascript-data-structure
-Practice data structures in JavaScript
+# Collection of code snippet that I've written to learn JavaScript
 
-Collection of JavaScript utlity that I've written to learn JavaScript
+## data-structure
+- linked list
+- doubly linked list
+- hash table
+
+## code-exercise
+- two pointer
+ 
